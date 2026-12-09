@@ -1,3 +1,5 @@
+Your name: [Matthew]
+
 /*
 ITD110 Zen Garden Project
 Your name: [Your name]
@@ -81,3 +83,236 @@ img {
 #disclaimer a:focus {
     outline-color: #0f172a;
 }
+
+/* Header and branding */
+
+#site-header {
+    background-color: #1e293b;
+}
+
+#branding {
+    background-color: #f8fafc;
+    color: #0f172a;
+    padding: 2rem;
+    text-align: center;
+}
+
+#branding img {
+    width: 80%;
+    max-width: 500px;
+}
+
+#branding a {
+    color: #0f172a;
+}
+
+/* Navigation using Flexbox */
+
+#utility-nav ul,
+#main-nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+#utility-nav > ul,
+#main-nav > ul {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+#utility-nav,
+#main-nav {
+    padding: 1rem;
+    background-color: #1e293b;
+}
+
+#main-nav a,
+#utility-nav a {
+    display: block;
+    padding: 0.5rem;
+}
+
+#main-nav a:hover,
+#utility-nav a:hover {
+    background-color: #38bdf8;
+    color: #0f172a;
+}
+
+/* Dropdown menus */
+
+.submenu {
+    display: none;
+    background-color: #1e293b;
+}
+
+.menu-item:hover .submenu,
+.menu-item:focus-within .submenu {
+    display: block;
+}
+
+/* Main layout using named grid areas */
+
+#main {
+    display: grid;
+    grid-template-areas:
+        "hero hero"
+        "news news"
+        "events quicklinks";
+    grid-template-columns: 2fr 1fr;
+    gap: 2rem;
+    width: 92%;
+    margin: auto;
+    padding: 2rem 0;
+}
+
+#main > section {
+    min-width: 0;
+}
+
+/* Hero section */
+
+#hero {
+    grid-area: hero;
+    background-color: #1e293b;
+    padding: 4vw;
+    border-radius: 12px;
+    text-align: center;
+}
+
+/* News section */
+
+#news {
+    grid-area: news;
+}
+
+.card-list {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+.card {
+    background-color: #1e293b;
+    border: 1px solid #38bdf8;
+    border-radius: 10px;
+    padding: 1rem;
+}
+
+.card img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+#news .card h3 {
+    color: #38bdf8;
+}
+
+/* Upcoming events */
+
+#events {
+    grid-area: events;
+    background-color: #1e293b;
+    padding: 1.5rem;
+    border-radius: 10px;
+}
+
+.event {
+    padding: 1rem;
+    border-bottom: 1px solid #cbd5e1;
+}
+
+/* Quick links */
+
+#quick-links {
+    grid-area: quicklinks;
+    background-color: #1e293b;
+    padding: 1.5rem;
+    border-radius: 10px;
+}
+
+#quick-links li {
+    margin-bottom: 1rem;
+}
+
+#quick-links img {
+    width: 24px;
+    vertical-align: middle;
+}
+
+/* Footer */
+
+#site-footer {
+    background-color: #1e293b;
+    padding: 2rem;
+    border-top: 3px solid #38bdf8;
+    overflow-wrap: anywhere;
+}
+
+#site-footer section {
+    margin-bottom: 1.5rem;
+}
+
+#social img {
+    width: 32px;
+    height: auto;
+}
+
+/* Keyboard accessibility */
+
+#skip-link {
+    display: inline-block;
+    padding: 0.5rem;
+}
+
+#branding a:focus {
+    outline-color: #0f172a;
+}
+
+a:focus-visible {
+    outline-style: solid;
+    outline-width: 3px;
+    outline-offset: 3px;
+}
+
+/* Responsive layout for phones */
+
+@media (max-width: 700px) {
+
+    #main {
+        grid-template-areas:
+            "hero"
+            "news"
+            "events"
+            "quicklinks";
+        grid-template-columns: 1fr;
+        width: 95%;
+    }
+
+    .card-list {
+        grid-template-columns: 1fr;
+    }
+
+    #main-nav > ul,
+    #utility-nav > ul {
+        flex-direction: column;
+    }
+
+    /* Show submenu links on phones
+       because phones do not have hover. */
+
+    .submenu {
+        display: block;
+    }
+
+    h1 {
+        font-size: 1.8rem;
+    }
+
+    h2 {
+        font-size: 1.5rem;
+    }
+}.
