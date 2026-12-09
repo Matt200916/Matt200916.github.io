@@ -1,7 +1,83 @@
 /*
-  ITD110 Zen Garden Project
-  Your name:
-  Your design concept (one sentence):
+ITD110 Zen Garden Project
+Your name: [Your name]
+Design concept: A modern technology website
+with a dark blue theme.
 
-  All of your CSS goes in this file.
+Color palette:
+Navy: #0f172a
+Slate: #1e293b
+Light blue: #38bdf8
+White: #f8fafc
+Silver: #cbd5e1
 */
+
+/* General page styling */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #0f172a;
+    color: #f8fafc;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+/* Headings */
+
+h1, h2, h3 {
+    font-family: Georgia, serif;
+    color: #38bdf8;
+}
+
+h1 {
+    font-size: 2.5rem;
+}
+
+h2 {
+    font-size: 2rem;
+}
+
+/* Links */
+
+a {
+    color: #38bdf8;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+a:focus {
+    outline: 3px solid #38bdf8;
+    outline-offset: 3px;
+}
+
+/* Images */
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Project disclaimer */
+
+#disclaimer {
+    background-color: #38bdf8;
+    color: #0f172a;
+    padding: 1rem;
+    text-align: center;
+    font-weight: bold;
+}
+
+#disclaimer a {
+    color: #0f172a;
+}
+
+#disclaimer a:focus {
+    outline-color: #0f172a;
+}
